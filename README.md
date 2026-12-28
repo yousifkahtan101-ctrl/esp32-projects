@@ -1,2 +1,2 @@
 # esp32-projects
-Persona projects, tracking my progress.
+Personal projects, tracking my progress.
