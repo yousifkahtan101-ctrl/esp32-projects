@@ -17,3 +17,9 @@
 ## Results
 
 The light blinked successfully. I experimented with the delay values and learned that the delay after HIGH sets how long the light stays on, and the delay after LOW sets how long it stays off, both in milliseconds.
+
+## Videos
+
+- IMG_9540.mov: 1000 ms on, 1000 ms off
+- IMG_9546.mov: 100 ms on, 100 ms off
+- IMG_9547.mov: 1000 ms on, 100 ms off
