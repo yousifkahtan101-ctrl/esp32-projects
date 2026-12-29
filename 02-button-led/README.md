@@ -15,7 +15,7 @@
 
 ## Results
 
-The LED lights while the button is held and turns off when released. I learned how inputs and outputs work; I learned how breadboards, buttons, and LEDs work; and that a pressed button reads LOW with INPUT_PULLUP.
+The LED lights while the button is held and turns off when released. I learned how inputs and outputs work; I learned how breadboards, buttons, and LEDs work; I learned that a pressed button reads LOW with INPUT_PULLUP.
 
 ## Videos
 
