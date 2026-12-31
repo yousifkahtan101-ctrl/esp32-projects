@@ -18,4 +18,4 @@ I could control the LED's brightness using the knob on the potentiometer success
 
 ## Videos
 
-- [video filename]: pressing the button turns the LED on
+- IMG_9590: turning the knob controls the LED brightness, twisting left to dim it, and right to brighten it.
